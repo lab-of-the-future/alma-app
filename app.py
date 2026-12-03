@@ -34,6 +34,7 @@ LINKS = {
     # Team LinkedIn profiles
     "linkedin_andrea": "https://www.linkedin.com/in/andrea-rico-montana/",
     "linkedin_charlie": "https://www.linkedin.com/in/charrayner/",
+    "linkedin_kai": "https://www.linkedin.com/in/kai-lascheit-985658219/",
 }
 
 HACKATHON_NAME = "Lab-of-the-Future Hackathon"
